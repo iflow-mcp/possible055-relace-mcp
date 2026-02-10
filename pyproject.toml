@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "relace-mcp"
+name = "iflow-mcp_possible055-relace-mcp"
 version = "0.2.5.dev3"
 description = "Unofficial Relace MCP Server - Fast code merging via Relace API"
 readme = "README.md"
